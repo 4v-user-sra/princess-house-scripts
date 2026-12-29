@@ -51,7 +51,7 @@ export default function App() {
                   </h1>
 
                   <p className="text-base sm:text-[17px] leading-[1.65] text-[#2F3437] max-w-2xl">
-                    A retomada começa por quem já pediu orçamento ou já esteve em uma festa — e não pelos 5.490 contatos de uma vez. O ritmo é de 20 pessoas por dia para a Juliana responder tudo com qualidade, enquanto os criativos perto das escolas entram em fevereiro na volta às aulas trabalhando presença de marca.
+                    A retomada começa por quem já pediu orçamento ou já esteve em uma festa — e não pelos 5.490 contatos de uma vez.
                   </p>
                 </div>
 
