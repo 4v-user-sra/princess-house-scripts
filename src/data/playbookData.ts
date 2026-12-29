@@ -166,12 +166,12 @@ export const regraGrupos: RuleGroup[] = [
         detail: 'Passadas 24 horas da última interação da cliente, o canal oficial exige texto previamente aprovado.',
       },
       {
-        number: '06',
+        number: '03',
         label: 'Etiqueta da Juliana antes do envio',
         detail: 'Aplicar a etiqueta antes de disparar. Sem ela, a resposta cai na Lady Princess e reinicia o atendimento do zero.',
       },
       {
-        number: '11',
+        number: '04',
         label: 'Conferência semanal de créditos na Umbler',
         detail: 'Validar saldo antes de cada semana. A automação já ficou de 3 a 4 dias parada por falta de crédito.',
       },
@@ -181,17 +181,17 @@ export const regraGrupos: RuleGroup[] = [
     title: 'Cadência, Limites e Proteção',
     items: [
       {
-        number: '04',
+        number: '05',
         label: 'Máximo de 2 tentativas sem resposta',
         detail: 'Intervalo de 7 dias entre a primeira e a segunda mensagem. Sem retorno após a segunda, pausa obrigatória de 60 dias.',
       },
       {
-        number: '05',
+        number: '06',
         label: 'Saída fácil em toda mensagem',
         detail: 'Encerrar sempre com "Se preferir não receber mensagens, responda SAIR." para proteger a nota de qualidade na Meta.',
       },
       {
-        number: '09',
+        number: '07',
         label: 'Higienização prévia da lista',
         detail: 'Remover da cadência qualquer família que já tenha contrato ou festa confirmada para 2027.',
       },
@@ -206,7 +206,7 @@ export const regraGrupos: RuleGroup[] = [
         detail: 'Nunca usar o termo "vendedora" em abordagens, áudios, roteiros ou comunicações internas/externas.',
       },
       {
-        number: '10',
+        number: '09',
         label: 'Planilha única de acesso restrito',
         detail: 'Dados das crianças ficam em um único documento restrito a Elaine, Conceição, Juliana e V4. Proibido circular listas ou fotos em grupos.',
       },

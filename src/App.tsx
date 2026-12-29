@@ -338,7 +338,7 @@ export default function App() {
                   Atendimento da Juliana: visita antes de desconto
                 </h2>
                 <p className="text-[15px] leading-[1.65] text-[#787774]">
-                  Em vez de enviar orçamento, dar um “oi” e logo baixar o valor, a mudança central é convidar a mãe para conhecer a casa. O ticket médio caiu para perto de R$ 2.857 em dezembro, e o pacote Prime entrega cerca de 30% de margem contra 15% a 20% do VIP.
+                  Em vez de enviar orçamento, dar um “oi” e logo baixar o valor, a mudança central é convidar a mãe para conhecer a casa.
                 </p>
               </div>
             </Reveal>
